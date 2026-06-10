@@ -3,6 +3,8 @@ from vision.extractText import extract_text_from_image
 import shutil
 import os
 
+import utils.transport
+import utils.session
 app = FastAPI()
 
 SCREENSHOT_DIR = "screenshot"
